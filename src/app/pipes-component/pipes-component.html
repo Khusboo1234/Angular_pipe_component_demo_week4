@@ -1,0 +1,17 @@
+<!-- Date Pipes  -->
+<p>Today date is {{ todaysDate | date:'fullDate' }}</p>
+<!-- Currency Pipe -->
+<p>Price: {{ productPrice | currency:'USD':'symbol':'1.2-2' }}</p>
+<!-- Uppercase and Lowercase -->
+<p>{{ welcomeMessage | uppercase }}</p>
+<p>{{ welcomeMessage | lowercase }}</p>
+<!-- Decimal Pipe -->
+<p>Product Rating: {{ productRating | number:'1.1-2' }}</p>
+<!-- Percent Pipe -->
+<p>Discount: {{ discount | percent }}</p>
+<!-- Slice Pipe -->
+<p>First 4 letters of the product name: {{ productName | slice:0:4 }}</p>
+<hr>
+<!-- Note on Pure and Impure Pipes -->
+<p><strong>Pure Pipes:</strong> Only run when input changes</p>
+<p><strong>Impure Pipes:</strong> Run on every change detection cycle</p>
